@@ -10,7 +10,7 @@ Edited and tested 2 Dec 2015 by @smokingwheels.
 
 The installation of Genymotion is very simple on Debian Jessie taking into consideration a few things after the installation.
 
-First download is the latest version of Genymotion Linux Debian 64 bit (the 32-bit version is available only for Ubuntu available). You find the download at the bottom on this page https://www.genymotion.com/#! / download, select the Linux operating system.
+First download is the latest version of Genymotion Linux Debian 64 bit (the 32-bit version is available only for Ubuntu available). You find the download at the bottom on this page [Genymotion Downloads](https://www.genymotion.com/#!/download) , select the Linux operating system.
 
 Then you need the VirtualBox by Oracle and that in turn requires Java (best the current Java 8 from Oracle).
 The VirtualBox there in the current version 5.x.x is [Here](https://www.virtualbox.org/wiki/Downloads)
@@ -94,10 +94,10 @@ cd /opt/genymotion/
 ./genymotion
 ```
 Point out, I got the following error message:
-. / genymotion: error while loading shared libraries: libQtWebKit.so. 4: cannot open shared object file: no such file or directory
-. / genymotion: error while loading shared libraries: libQtScript.so. 4: cannot open shared object file: no such file or directory
-. / genymotion: error while loading shared libraries: libQtSql.so. 4: cannot open shared object file: no such file or directory
-. / genymotion: error while loading shared libraries: libQtsvt.so. 4: cannot open shared object file: no such file or directory
+`. / genymotion: error while loading shared libraries: libQtWebKit.so. 4: cannot open shared object file: no such file or directory`.
+`. / genymotion: error while loading shared libraries: libQtScript.so. 4: cannot open shared object file: no such file or directory`.
+`. / genymotion: error while loading shared libraries: libQtSql.so. 4: cannot open shared object file: no such file or directory`.
+`. / genymotion: error while loading shared libraries: libQtSvt.so. 4: cannot open shared object file: no such file or directory`.
 
 `To resolve`, you install the following packages with APT
 ```
