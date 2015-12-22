@@ -125,3 +125,14 @@ loklak_wok_android tried on these devices so far.
  
 HTC One XL APK 1.7 [Youtube](https://youtu.be/2iGju3yVVTk)
 HTC Evo APK 1.8 [Youtube](https://youtu.be/ju9cmY4M5CQ)
+
+
+Debian 8.2 Jessie
+
+22-12-2015
+Genymotion have updated there qtlibs to version 5 so you may skip these steps now I am not too sure but.
+
+apt-get install libqtwebkit4
+apt-get install libqt4-script
+apt-get install libqt4-sql
+apt-get install libqt4-svt  (Could not resolve this one)
